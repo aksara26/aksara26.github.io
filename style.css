@@ -1085,6 +1085,21 @@ body.lightbox-open{ overflow:hidden; }
   width:100%;
   height:auto;
 }
+.cert-preview.placeholder{
+  display:block;
+  max-width:880px;
+  margin:0 auto;
+  padding:9px;
+  background:var(--paper);
+  border:1px solid var(--ink);
+  outline:1px solid rgba(34,26,17,.35);
+  outline-offset:3px;
+}
+.cert-preview.placeholder svg{
+  display:block;
+  width:100%;
+  height:auto;
+}
 .cert-body{
   max-width:880px;
   margin:26px auto 0;
