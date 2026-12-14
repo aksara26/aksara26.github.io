@@ -776,14 +776,17 @@ body.lightbox-open{ overflow:hidden; }
 }
 
 /* ---------- lelakon renang ---------- */
-.renang-gallery{
+.renang-gallery,
+.ngegril-gallery{
   display:grid;
   grid-template-columns:minmax(0, .82fr) minmax(0, 1.18fr);
   gap:26px;
   align-items:start;
   margin-bottom:28px;
 }
-.renang-gallery .photo{ margin:0; }
+.renang-gallery .photo,
+.ngegril-gallery .photo{ margin:0; }
+.ngegril-gallery .photo:last-child{ margin-top:38px; }
 
 .subsection{
   margin-top:36px;
@@ -1481,6 +1484,9 @@ body.lightbox-open{ overflow:hidden; }
   .futsal-grid .photo{ max-width:440px; }
   .renang-gallery{ grid-template-columns:1fr; gap:24px; justify-items:center; }
   .renang-gallery .photo{ width:100%; max-width:560px; }
+  .ngegril-gallery{ grid-template-columns:1fr; gap:24px; justify-items:center; }
+  .ngegril-gallery .photo{ width:100%; max-width:560px; }
+  .ngegril-gallery .photo:last-child{ margin-top:0; }
 
   .teasers{ grid-template-columns:1fr; }
   .teaser{
