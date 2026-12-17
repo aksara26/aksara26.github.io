@@ -92,9 +92,14 @@
       });
     });
 
-    document.querySelectorAll('a[href="#perpustakaan"]').forEach(function (link) {
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      const target = link.getAttribute('href').slice(1);
+      const isActivity = activityButtons.some(function (button) {
+        return button.dataset.activityFilter === target;
+      });
+      if (!isActivity) return;
       link.addEventListener('click', function () {
-        selectActivity('perpustakaan');
+        selectActivity(target);
       });
     });
 
@@ -113,11 +118,11 @@
     overlay.className = 'lightbox';
     overlay.setAttribute('role', 'dialog');
     overlay.setAttribute('aria-modal', 'true');
-    overlay.setAttribute('aria-label', 'Pratinjau foto');
+    overlay.setAttribute('aria-label', 'Pamirsa foto');
     overlay.setAttribute('aria-describedby', 'lightbox-caption');
     overlay.hidden = true;
     overlay.innerHTML =
-      '<button type="button" class="lightbox-close" aria-label="Tutup pratinjau">&times;</button>' +
+      '<button type="button" class="lightbox-close" aria-label="Nutup pamirsa">&times;</button>' +
       '<figure class="lightbox-figure">' +
         '<img class="lightbox-img" alt="" decoding="async">' +
         '<figcaption class="lightbox-caption" id="lightbox-caption" hidden></figcaption>' +
